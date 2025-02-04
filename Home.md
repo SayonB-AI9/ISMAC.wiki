@@ -20,13 +20,13 @@ ISMAC is a comprehensive system designed to build trust in digital media by auth
 
 The ISMAC framework is divided into several core modules, each documented in detail in separate wiki pages:
 
-- [**AI Detection & Watermarking Engine**](./AI-Detection-Watermarking)  
+- [**AI Detection & Watermarking Engine**](./Synthetic-Media-Detection-and-Watermarking-Engine)  
   Learn about our state-of-the-art detection algorithms, watermarking techniques, performance metrics, and real-world utility numbers.
 
-- [**Blockchain Provenance System**](./Blockchain-Provenance)  
+- [**Blockchain Provenance System**](./Blockchain-Provenance-System)  
   Explore how we use blockchain technology to create a tamper-proof ledger of digital content, including smart contract details, scalability measures, and compliance considerations.
 
-- [**Crawler & Auto-Tagging Module**](./Crawler-Auto-Tagging)  
+- [**Crawler & Auto-Tagging Module**](./Crawler-&-Auto‐Tagging-Module)  
   Understand our distributed crawling infrastructure, the hybrid AI pipeline for content classification, and the auto-tagging mechanism that ensures real-time content monitoring.
 
 - [**User Interface (UI)**](./User-Interface)  
