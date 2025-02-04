@@ -42,29 +42,3 @@ Visit our [Roadmap page](./Roadmap) for detailed timelines, milestones, and futu
 
 ---
 
-## Getting Started
-
-If you're new to ISMAC:
-1. **Explore the Wiki:** Familiarize yourself with each module by reading through the detailed whitepapers.
-2. **Check the Roadmap:** Understand where the project is headed and current development priorities.
-3. **Join the Community:** Read our [Contribution Guidelines](./Contribution-Guidelines) and [FAQ](./FAQ) to learn how you can help.
-
----
-
-## Contributing
-
-We welcome contributions from developers, researchers, and enthusiasts. Please review our [Contribution Guidelines](./Contribution-Guidelines) for details on how to get involved. Whether you're submitting a bug report, feature request, or a pull request, your input is invaluable to building a trustworthy digital media ecosystem.
-
----
-
-## Resources & Support
-
-- **Documentation:** Detailed API docs, whitepapers, and design documents are available in this wiki.
-- **Community:** Join our discussion forums, mailing list, or Discord channel for real-time support and collaboration.
-- **Contact:** For questions or feedback, please reach out via our [Contact page](./Contact).
-
----
-
-Thank you for visiting the ISMAC Wiki. Together, we can build a safer, more transparent digital future!
-
-*Happy coding and verifying!*
