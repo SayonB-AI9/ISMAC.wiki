@@ -29,9 +29,6 @@ The ISMAC framework is divided into several core modules, each documented in det
 - [**Crawler & Auto-Tagging Module**](./Crawler-&-Auto‐Tagging-Module)  
   Understand our distributed crawling infrastructure, the hybrid AI pipeline for content classification, and the auto-tagging mechanism that ensures real-time content monitoring.
 
-- [**User Interface (UI)**](./User-Interface)  
-  Dive into the design and functionality of our dashboards, including the Creator Dashboard, Verification Portal, and Public Explorer, all aimed at simplifying the interaction with ISMAC.
-
 ---
 
 ## Roadmap
